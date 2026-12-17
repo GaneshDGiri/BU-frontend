@@ -1,0 +1,6 @@
+{
+  "name": "VCreaTek BU Profitability Cockpit",
+  "description": "Enterprise role-based Business Unit profitability, staffing, financial governance, and health score cockpit prototype for VCreaTek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
